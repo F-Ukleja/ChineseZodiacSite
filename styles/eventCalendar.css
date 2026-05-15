@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fffbc3;
+  padding: 20px;
+  min-height: 100vh;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 40px;
+  border: 3px solid #daa520;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+h1 {
+  color: #8b0000;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+.calendar-nav {
+  background-color: #8b0000;
+  color: white;
+}
+.calendar-nav td {
+  padding: 10px;
+  text-align: center;
+}
+.calendar-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.calendar-nav a:hover {
+  color: #daa520;
+}
+.month-name {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.day-headers th {
+  background-color: #daa520;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+.calendar-day {
+  border: 1px solid #ddd;
+  padding: 10px;
+  height: 100px;
+  vertical-align: top;
+  width: 14.28%;
+}
+.calendar-day strong {
+  color: #8b0000;
+  font-size: 1.1em;
+}
+.calendar-day a {
+  color: #2d7a2d;
+  text-decoration: none;
+  font-size: 0.9em;
+}
+.calendar-day a:hover {
+  text-decoration: underline;
+}
+.link {
+  text-align: center;
+  margin-top: 30px;
+}
+.link a {
+  color: #8b0000;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1em;
+  margin: 0 15px;
+}
+.link a:hover {
+  color: #daa520;
+}
